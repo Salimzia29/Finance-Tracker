@@ -4,7 +4,7 @@
 #include <iomanip>
 #include "TransactionManager.h"
 
-const std::string FileName = "/Users/salim/Desktop/C++/Finance Tracker/Finance Tracker/Transaction.csv";
+const std::string FileName = "/Users/salim/Desktop/C++/Finance Tracker/Transaction.csv";
 
 void DisplayMenu() {
     std::cout << "\n===== Personal Finance Tracker =====\n";
